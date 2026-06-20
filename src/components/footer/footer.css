@@ -1,0 +1,80 @@
+.footer {
+    background-color: #1a1a1a; /* Sleek dark background */
+    color: #ffffff;
+    padding: 40px 20px 10px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-section h2 {
+    font-family: 'Georgia', serif; /* Optional: Gives TestNest a classy look */
+    color: #f1f1f1;
+    margin-bottom: 15px;
+}
+
+.footer-section h3 {
+    color: #ffc107; /* Gold/yellow accent to highlight section headers */
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-section p {
+    line-height: 1.6;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effects for links */
+.footer-section ul li a:hover, .social-icons a:hover {
+    color: #ffc107;
+}
+
+.social-icons a {
+    color: #b3b3b3;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* Bottom thin bar */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333333;
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #777777;
+    font-size: 13px;
+}
